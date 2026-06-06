@@ -1,0 +1,17 @@
+{
+  "name": "ai-code-review-auth",
+  "version": "1.0.0",
+  "description": "AI-assisted code review practice",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "Надточій Сергій",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "jest": "^30.2.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
